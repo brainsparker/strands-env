@@ -20,7 +20,7 @@ GOOGLE_SERPER_DEV_URL = "https://google.serper.dev/search"
 GOOGLE_CUSTOM_SEARCH_URL = "https://www.googleapis.com/customsearch/v1"
 YOUCOM_FREE_SEARCH_URL = "https://api.you.com/v1/agents/search"
 YOUCOM_SEARCH_URL = "https://ydc-index.io/v1/search"
-YOUCOM_USER_AGENT = "youdotcom-integration/strands-rl-strands-env"
+YOUCOM_USER_AGENT = "youdotcom-integration/open-rollout-strands-env"
 YOUCOM_MAX_RETRY_AFTER = 5.0  # seconds; a longer Retry-After fails the call instead of stalling a rollout
 
 type WebSearchAPIProvider = Literal["serper", "google", "youcom"]
